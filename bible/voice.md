@@ -1,0 +1,2 @@
+# Voice Bible
+Gunakan suara sintetis original, bukan kloning suara anak asli. Baim: suara balita jernih, artikulasi relatif lancar, percaya diri. Lulu: register rendah yang lucu, tetap terdengar seperti anak, nyanyian original pendek. Zayn: energik, spontan, intonasi konyol. Nenek: hangat. Bahasa Indonesia natural, kalimat singkat. Buat sampel dan minta persetujuan sebelum mengunci voice ID. Jangan gunakan musik berhak cipta tanpa izin. Simpan dialog, voice ID, lisensi dan pengaturan per episode.

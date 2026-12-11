@@ -1,0 +1,2 @@
+# Environment
+Kampung fiktif Indonesia, rumah kayu beratap genteng, halaman tanah, pagar bambu, tanaman tropis, sawah, kebun, kandang, sungai, warung, lapangan dan markas. Cahaya hangat, tekstur 3D stylized, ekspresi film keluarga. Nenek penyayang, kakek lucu, orang tua, warga, kambing putih dan ayam jago. Karakter pendukung pada poster merupakan usulan desain, bukan identitas keluarga nyata. Pertahankan geografi rumah dan halaman antarscene. Aktivitas dekat air/hewan dengan pengawasan dewasa; fantasi jelas fiktif.

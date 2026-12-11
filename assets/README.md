@@ -1,0 +1,1 @@
+Baim v2 is latest outfit reference; v1 useful for unobstructed face. Group reference heights illustrative. Environment poster supporting roles provisional. Episode thumbnail is landscape promotional art, not final vertical cover or keyframe. All are raster references, not rigged models.
