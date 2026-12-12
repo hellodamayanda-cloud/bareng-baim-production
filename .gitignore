@@ -2,3 +2,5 @@
 .env.*
 *.key
 __pycache__/
+final_output/concat.txt
+final_output/mix_*.wav

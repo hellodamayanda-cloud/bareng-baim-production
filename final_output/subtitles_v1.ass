@@ -1,0 +1,21 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,DejaVu Sans,54,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,6,2,2,70,70,330,1
+Style: Name,DejaVu Sans,44,&H0000D7FF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,5,2,2,70,70,410,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.40,0:00:02.66,Sub,,0,0,0,,{\c&H0000D7FF&}BAIM:{\c&H00FFFFFF&} Kok jemput Baim pakai kambing?
+Dialogue: 0,0:00:03.80,0:00:05.44,Sub,,0,0,0,,{\c&H0000D7FF&}ZAYN:{\c&H00FFFFFF&} Ini mobil sultan!
+Dialogue: 0,0:00:08.80,0:00:12.04,Sub,,0,0,0,,{\c&H0000D7FF&}LULU:{\c&H00FFFFFF&} ♪ Selamaaat dataaang Baaaim! ♪
+Dialogue: 0,0:00:17.35,0:00:19.73,Sub,,0,0,0,,{\c&H0000D7FF&}BAIM:{\c&H00FFFFFF&} Abang! Mobilnya dimakan!
+Dialogue: 0,0:00:20.60,0:00:22.41,Sub,,0,0,0,,{\c&H0000D7FF&}ZAYN:{\c&H00FFFFFF&} Yaaah! Mobil aku!
+Dialogue: 0,0:00:27.50,0:00:29.97,Sub,,0,0,0,,{\c&H0000D7FF&}BAIM:{\c&H00FFFFFF&} Udah, Baim jalan aja.
+Dialogue: 0,0:00:30.50,0:00:31.90,Sub,,0,0,0,,{\c&H0000D7FF&}NENEK:{\c&H00FFFFFF&} Hahaha!
+Dialogue: 0,0:00:38.00,0:00:39.63,Sub,,0,0,0,,{\c&H0000D7FF&}BAIM:{\c&H00FFFFFF&} Ini siapa lagi?
+Dialogue: 1,0:00:42.30,0:00:45.00,Sub,,0,0,0,,{\an5\pos(540,1560)\fs120\c&H0000D7FF&\bord9\fad(250,0)\t(0,300,\fscx115\fscy115)\t(300,500,\fscx100\fscy100)}BERSAMBUNG...

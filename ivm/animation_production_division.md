@@ -1,6 +1,6 @@
 # Ibrahim Viral Media — Divisi Animation Production
 
-Status: **AKTIF (mode audit / pra-produksi)** sejak 2026-12-11
+Status: **AKTIF — produksi Rp0 (2.5D)**, pilot BB-S01E01 v1 menunggu approval CEO (2026-12-12)
 Proyek: Bareng Baim — Season 1 "Baim Mudik ke Kampung"
 Pilot: BB-S01E01 — Penjemputan VIP Baim (episode lain ditahan sampai pilot disetujui CEO)
 
@@ -33,3 +33,13 @@ Catatan: peran adalah tanggung jawab alur kerja yang dijalankan oleh Director, b
 | publisher | SIAP (paket metadata saja) | Publikasi otomatis dilarang; perlu approval CEO |
 
 Aturan tetap: tidak ada pengeluaran, transfer aset karakter ke layanan eksternal, atau publikasi tanpa persetujuan CEO.
+
+## Update 2026-12-12 — mode Rp0
+| Peran | Status | Tools |
+|---|---|---|
+| image_artist | AKTIF (layer 2.5D) | rembg (lokal) |
+| video_artist | AKTIF (animasi 2.5D) | `pipeline/render_shots.py` |
+| voice_director | AKTIF (sintetis) | Piper TTS lokal + FFmpeg rubberband |
+| editor | AKTIF | FFmpeg |
+| quality_controller | AKTIF (visual & teknis; audio perlu telinga manusia) | ffprobe, ebur128 |
+| publisher | SIAGA | Publikasi dilarang tanpa approval CEO |
