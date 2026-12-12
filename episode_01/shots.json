@@ -1,0 +1,74 @@
+[
+  {
+    "id": "S01",
+    "start": 0,
+    "end": 3,
+    "action": "Baim dengan koper melihat kambing dan gerobak daun",
+    "dialog": "Baim: Kok jemput Baim pakai kambing?",
+    "image_prompt": "Stylized high-quality cinematic 3D family animation, vertical 9:16, warm Indonesian village courtyard, same approved character faces and age proportions, same outfits, consistent wooden house and daylight, no text, no watermark, no extra limbs, no duplicate characters. Baim dengan koper melihat kambing dan gerobak daun. Medium close-up, reveal goat and cart; curious face",
+    "video_prompt": "Medium close-up, reveal goat and cart; curious face. Preserve reference identity. Baim: Kok jemput Baim pakai kambing?"
+  },
+  {
+    "id": "S02",
+    "start": 3,
+    "end": 8,
+    "action": "Zayn menunjuk gerobak",
+    "dialog": "Zayn: Ini mobil sultan!",
+    "image_prompt": "Stylized high-quality cinematic 3D family animation, vertical 9:16, warm Indonesian village courtyard, same approved character faces and age proportions, same outfits, consistent wooden house and daylight, no text, no watermark, no extra limbs, no duplicate characters. Zayn menunjuk gerobak. Low child-eye camera, proud gesture",
+    "video_prompt": "Low child-eye camera, proud gesture. Preserve reference identity. Zayn: Ini mobil sultan!"
+  },
+  {
+    "id": "S03",
+    "start": 8,
+    "end": 14,
+    "action": "Lulu bernyanyi dengan mic pink",
+    "dialog": "Lulu: Selamaaatt dataaang Baaaim!",
+    "image_prompt": "Stylized high-quality cinematic 3D family animation, vertical 9:16, warm Indonesian village courtyard, same approved character faces and age proportions, same outfits, consistent wooden house and daylight, no text, no watermark, no extra limbs, no duplicate characters. Lulu bernyanyi dengan mic pink. Medium close-up, swaying pigtails",
+    "video_prompt": "Medium close-up, swaying pigtails. Preserve reference identity. Lulu: Selamaaatt dataaang Baaaim!"
+  },
+  {
+    "id": "S04",
+    "start": 14,
+    "end": 20,
+    "action": "Kambing makan dekorasi, Baim menunjuk",
+    "dialog": "Baim: Abang! Mobilnya dimakan!",
+    "image_prompt": "Stylized high-quality cinematic 3D family animation, vertical 9:16, warm Indonesian village courtyard, same approved character faces and age proportions, same outfits, consistent wooden house and daylight, no text, no watermark, no extra limbs, no duplicate characters. Kambing makan dekorasi, Baim menunjuk. Insert goat chewing then reaction",
+    "video_prompt": "Insert goat chewing then reaction. Preserve reference identity. Baim: Abang! Mobilnya dimakan!"
+  },
+  {
+    "id": "S05",
+    "start": 20,
+    "end": 27,
+    "action": "Zayn panik, Lulu menyanyi",
+    "dialog": "Zayn: Yahhh! Mobil aku!",
+    "image_prompt": "Stylized high-quality cinematic 3D family animation, vertical 9:16, warm Indonesian village courtyard, same approved character faces and age proportions, same outfits, consistent wooden house and daylight, no text, no watermark, no extra limbs, no duplicate characters. Zayn panik, Lulu menyanyi. Wide comedic reaction, goat remains calm",
+    "video_prompt": "Wide comedic reaction, goat remains calm. Preserve reference identity. Zayn: Yahhh! Mobil aku!"
+  },
+  {
+    "id": "S06",
+    "start": 27,
+    "end": 35,
+    "action": "Baim menarik koper ke rumah, Nenek tertawa",
+    "dialog": "Baim: Udah, Baim jalan aja.",
+    "image_prompt": "Stylized high-quality cinematic 3D family animation, vertical 9:16, warm Indonesian village courtyard, same approved character faces and age proportions, same outfits, consistent wooden house and daylight, no text, no watermark, no extra limbs, no duplicate characters. Baim menarik koper ke rumah, Nenek tertawa. Gentle tracking shot toward porch",
+    "video_prompt": "Gentle tracking shot toward porch. Preserve reference identity. Baim: Udah, Baim jalan aja."
+  },
+  {
+    "id": "S07",
+    "start": 35,
+    "end": 42,
+    "action": "Ayam berkokok, Baim menoleh",
+    "dialog": "Baim: Ini siapa lagi?",
+    "image_prompt": "Stylized high-quality cinematic 3D family animation, vertical 9:16, warm Indonesian village courtyard, same approved character faces and age proportions, same outfits, consistent wooden house and daylight, no text, no watermark, no extra limbs, no duplicate characters. Ayam berkokok, Baim menoleh. Reveal rooster at safe distance, reaction",
+    "video_prompt": "Reveal rooster at safe distance, reaction. Preserve reference identity. Baim: Ini siapa lagi?"
+  },
+  {
+    "id": "S08",
+    "start": 42,
+    "end": 45,
+    "action": "Close-up Baim bingung, freeze frame",
+    "dialog": "",
+    "image_prompt": "Stylized high-quality cinematic 3D family animation, vertical 9:16, warm Indonesian village courtyard, same approved character faces and age proportions, same outfits, consistent wooden house and daylight, no text, no watermark, no extra limbs, no duplicate characters. Close-up Baim bingung, freeze frame. Hold reaction; add BERSAMBUNG in edit",
+    "video_prompt": "Hold reaction; add BERSAMBUNG in edit. Preserve reference identity. "
+  }
+]

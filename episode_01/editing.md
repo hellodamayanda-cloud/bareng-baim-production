@@ -1,0 +1,2 @@
+# Editing
+Place shots in numeric order; trim to 3,5,6,6,7,8,7,3 seconds. Use hard cuts for comedy; final freeze and BERSAMBUNG overlay. Mix dialogue clearly above music, no clipping. Subtitle Indonesian, verify timing against final audio. Export H.264 MP4, AAC, 1080x1920, 30fps target. Inspect actual output with ffprobe and watch entire video. Caption: Baim baru sampai kampung, mobil sultannya malah dimakan kambing! #BarengBaim #TigaBocil. Mark AI animation where platform requires. CEO approval before upload.

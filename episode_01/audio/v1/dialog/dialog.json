@@ -1,0 +1,50 @@
+{
+ "S01": {
+  "who": "Baim",
+  "text": "Kok jemput Baim pakai kambing?",
+  "file": "dialog/S01.wav",
+  "dur": 1.758
+ },
+ "S02": {
+  "who": "Zayn",
+  "text": "Ini mobil sultan!",
+  "file": "dialog/S02.wav",
+  "dur": 1.138
+ },
+ "S03": {
+  "who": "Lulu",
+  "text": "Selamat datang, Baim!",
+  "file": "dialog/S03.wav",
+  "dur": 2.739
+ },
+ "S04": {
+  "who": "Baim",
+  "text": "Abang! Mobilnya dimakan!",
+  "file": "dialog/S04.wav",
+  "dur": 1.876
+ },
+ "S05": {
+  "who": "Zayn",
+  "text": "Yaaah! Mobil aku!",
+  "file": "dialog/S05.wav",
+  "dur": 1.307
+ },
+ "S06": {
+  "who": "Baim",
+  "text": "Udah, Baim jalan aja.",
+  "file": "dialog/S06.wav",
+  "dur": 1.97
+ },
+ "S06n": {
+  "who": "Nenek",
+  "text": "Ha ha ha ha!",
+  "file": "dialog/S06n.wav",
+  "dur": 0.802
+ },
+ "S07": {
+  "who": "Baim",
+  "text": "Ini siapa lagi?",
+  "file": "dialog/S07.wav",
+  "dur": 1.126
+ }
+}
